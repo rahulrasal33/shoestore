@@ -183,3 +183,4 @@ The frontend will be available at `http://localhost:5173` and the backend API at
 ---
 
 **Note:** This project is a prototype. For a production-ready application, consider adding more robust error handling, validation, logging, comprehensive testing, and advanced state management.
+# shoestore
