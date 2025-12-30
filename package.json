@@ -1,0 +1,26 @@
+{
+  "name": "shoe-store-monorepo",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce application for selling shoes.",
+  "main": "index.js",
+  "scripts": {
+    "install-server": "cd server && npm install",
+    "start-server": "cd server && npm start",
+    "install-client": "cd client && npm install",
+    "start-client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run start-server\" \"npm run start-client\"",
+    "install-all": "npm install && npm run install-server && npm run install-client"
+  },
+  "keywords": [
+    "react",
+    "node",
+    "express",
+    "mongodb",
+    "ecommerce"
+  ],
+  "author": "Gemini AI",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
